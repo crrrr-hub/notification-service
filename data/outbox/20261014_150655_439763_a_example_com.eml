@@ -1,0 +1,21 @@
+Subject: hi
+From: mock@notify.local
+To: a@example.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8700497167209515310=="
+
+--===============8700497167209515310==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+此邮件为 HTML 格式，请用支持 HTML 的客户端查看。
+
+--===============8700497167209515310==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<p>hello</p>
+
+--===============8700497167209515310==--
